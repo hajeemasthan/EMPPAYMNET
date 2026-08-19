@@ -1,0 +1,509 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="action" xml:space="preserve">
+    <value>الإجراء</value>
+  </data>
+  <data name="action1" xml:space="preserve">
+    <value>الإجراء</value>
+  </data>
+  <data name="addtocart" xml:space="preserve">
+    <value>أضف إلى السلة</value>
+  </data>
+  <data name="aemailwiththedetailshasbeensenttoyou" xml:space="preserve">
+    <value>تم إرسال بريد إلكتروني بالتفاصيل إليك</value>
+  </data>
+  <data name="alinkissenttoyouremail" xml:space="preserve">
+    <value>A link is sent to your email</value>
+  </data>
+  <data name="AlSayerGroupHolding" xml:space="preserve">
+    <value>حقوق الطبع والنشر 2025, مجموعة الساير.</value>
+  </data>
+  <data name="amount" xml:space="preserve">
+    <value>المبلغ المستحق</value>
+  </data>
+  <data name="amountinwords" xml:space="preserve">
+    <value>Amount in words</value>
+  </data>
+  <data name="approvedquandity" xml:space="preserve">
+    <value>الكمية المعتمدة</value>
+  </data>
+  <data name="Aspect" xml:space="preserve">
+    <value>الناحية</value>
+  </data>
+  <data name="cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="carthasbeenupdatedsuccessfully" xml:space="preserve">
+    <value>تم تحديث عربة التسوق بنجاح</value>
+  </data>
+  <data name="changepassword" xml:space="preserve">
+    <value>تغيير كلمة السر</value>
+  </data>
+  <data name="createorderrequest" xml:space="preserve">
+    <value>إنشاء طلب جديد</value>
+  </data>
+  <data name="createrequest" xml:space="preserve">
+    <value>إنشاء طلب جديد</value>
+  </data>
+  <data name="createsalesorder" xml:space="preserve">
+    <value>إنشاء طلب مبيعات</value>
+  </data>
+  <data name="creditcode" xml:space="preserve">
+    <value>Credit Code</value>
+  </data>
+  <data name="creditdetails" xml:space="preserve">
+    <value>تفاصيل الائتمان</value>
+  </data>
+  <data name="creditexposure" xml:space="preserve">
+    <value>Credit Exposure</value>
+  </data>
+  <data name="creditlimit" xml:space="preserve">
+    <value>Credit Limit</value>
+  </data>
+  <data name="cssdir" xml:space="preserve">
+    <value>.rtl</value>
+  </data>
+  <data name="CurrentLang" xml:space="preserve">
+    <value>ar</value>
+  </data>
+  <data name="customernumber" xml:space="preserve">
+    <value>رقم العميل</value>
+  </data>
+  <data name="dashboard" xml:space="preserve">
+    <value>لوحة المعلومات</value>
+  </data>
+  <data name="date" xml:space="preserve">
+    <value>التاريخ</value>
+  </data>
+  <data name="deductabletransaction" xml:space="preserve">
+    <value>العمليات المخصومة</value>
+  </data>
+  <data name="details" xml:space="preserve">
+    <value>تفاصيل الطلب</value>
+  </data>
+  <data name="dir" xml:space="preserve">
+    <value>rtl</value>
+  </data>
+  <data name="discription" xml:space="preserve">
+    <value>Discription</value>
+  </data>
+  <data name="employeeid" xml:space="preserve">
+    <value>الرقم الوظيفي</value>
+  </data>
+  <data name="employeename" xml:space="preserve">
+    <value>الإسم</value>
+  </data>
+  <data name="enteryourusernametoresetyourpassword" xml:space="preserve">
+    <value>يرجى الاتصال على مكتب الدعم لإعادة ضبط كلمة السر الخاصة بك</value>
+  </data>
+  <data name="flag" xml:space="preserve">
+    <value>uk.svg</value>
+  </data>
+  <data name="forgotpassword" xml:space="preserve">
+    <value>هل نسيت كلمة المرور</value>
+  </data>
+  <data name="forgotpwderrormsge" xml:space="preserve">
+    <value>It can happen to the best of us, and it just happened to you.
+
+Your username does not match our records</value>
+  </data>
+  <data name="gatewayissuepleasecheckwithIT" xml:space="preserve">
+    <value>هناك مشكلة في البوابة يرجى مراجعة قسم المعلوماتية.</value>
+  </data>
+  <data name="generatequote" xml:space="preserve">
+    <value>Generate Quote</value>
+  </data>
+  <data name="headerlang" xml:space="preserve">
+    <value>ar</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>الرئيسية</value>
+  </data>
+  <data name="Instructionsforresettingyourpasswordhavebeensenttoyourregisteredemail" xml:space="preserve">
+    <value>تم إرسال تعليمات إعادة ضبط كلمة المرور الخاصة بك إلى بريدك الإلكتروني المسجل</value>
+  </data>
+  <data name="itemsfound" xml:space="preserve">
+    <value>تم إيجاد المنتجات</value>
+  </data>
+  <data name="itemsincart" xml:space="preserve">
+    <value>المنتجات في سلة المشتريات</value>
+  </data>
+  <data name="itemsintheorder" xml:space="preserve">
+    <value>المنتجات بالترتيب</value>
+  </data>
+  <data name="jobtitle" xml:space="preserve">
+    <value>المسمى الوظيفي</value>
+  </data>
+  <data name="kindlycheckusernameandpassword" xml:space="preserve">
+    <value>فشل تسجيل الدخول، تحقق من بيانات الاعتماد الخاصة بك</value>
+  </data>
+  <data name="kindlysetnewpasswordforuser" xml:space="preserve">
+    <value>يرجى تعيين كلمة مرور جديدة للمستخدم</value>
+  </data>
+  <data name="kwd" xml:space="preserve">
+    <value>د.ك.</value>
+  </data>
+  <data name="langdesc" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="langdir" xml:space="preserve">
+    <value>en</value>
+  </data>
+  <data name="language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="limit" xml:space="preserve">
+    <value>حد</value>
+  </data>
+  <data name="login" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="logintoyouraccount" xml:space="preserve">
+    <value>تسجيل الدخول إلى حسابك</value>
+  </data>
+  <data name="mastercontactinfo" xml:space="preserve">
+    <value> داخلي:1111</value>
+  </data>
+  <data name="materialcode" xml:space="preserve">
+    <value>رمز المنتج</value>
+  </data>
+  <data name="materialdescription" xml:space="preserve">
+    <value>وصف المنتج</value>
+  </data>
+  <data name="myquotes" xml:space="preserve">
+    <value>My Quotes</value>
+  </data>
+  <data name="myrequests" xml:space="preserve">
+    <value>طلباتي</value>
+  </data>
+  <data name="mysalesorders" xml:space="preserve">
+    <value>طلبات المبيعات الخاصة بي</value>
+  </data>
+  <data name="mysalesorders1" xml:space="preserve">
+    <value>My Sales Orders</value>
+  </data>
+  <data name="netprice" xml:space="preserve">
+    <value>السعر الصافي</value>
+  </data>
+  <data name="number" xml:space="preserve">
+    <value>رقم الطلب</value>
+  </data>
+  <data name="oil" xml:space="preserve">
+    <value>زيت</value>
+  </data>
+  <data name="oldpassworddoesntmatchplease check" xml:space="preserve">
+    <value>الرقم السري السابق غير مطابق، يرجى امراجعة قسم المعلوماتية</value>
+  </data>
+  <data name="orderid" xml:space="preserve">
+    <value>رقم الطلب</value>
+  </data>
+  <data name="orderno" xml:space="preserve">
+    <value>رقم الطلب</value>
+  </data>
+  <data name="ordernumberismissingpleasecheckwithIT" xml:space="preserve">
+    <value>رقم الطلب غير موجود، يرجى مراجعة قسم المعلوماتية</value>
+  </data>
+  <data name="paint" xml:space="preserve">
+    <value>صبغ</value>
+  </data>
+  <data name="password" xml:space="preserve">
+    <value>كلمة السر</value>
+  </data>
+  <data name="passwordhasbeensuccessfullychanged" xml:space="preserve">
+    <value>تم تغيير كلمة المرور بنجاح</value>
+  </data>
+  <data name="passwordresetrequestrecieved" xml:space="preserve">
+    <value>Password Reset request recieved</value>
+  </data>
+  <data name="passwordshouldnotbesame" xml:space="preserve">
+    <value>يجب أن تكون كلمة السر مختلفة</value>
+  </data>
+  <data name="passwordStrenth" xml:space="preserve">
+    <value>قم بتعيين كلمة المرور الخاصة بك المؤلفة من 8 أحرف على الأقل والمكونة من أحرف وأرقام عشوائية ونصف العمود (؛) وعلامات الترقيم (على سبيل المثال #،$،% ومسافات)</value>
+  </data>
+  <data name="patmentid" xml:space="preserve">
+    <value>معرف الدفع</value>
+  </data>
+  <data name="paynow" xml:space="preserve">
+    <value>ادفع الآن</value>
+  </data>
+  <data name="placeitemsrequest" xml:space="preserve">
+    <value>طلباتي</value>
+  </data>
+  <data name="plans" xml:space="preserve">
+    <value>PLANS</value>
+  </data>
+  <data name="pleasecheckwithcompany" xml:space="preserve">
+    <value>Please check with company</value>
+  </data>
+  <data name="Pleaseentercivilid" xml:space="preserve">
+    <value>الرجاء إدخال الرقم المدني</value>
+  </data>
+  <data name="pleaseenterconfirmpassword" xml:space="preserve">
+    <value>يرجى تأكيد كلمة المرور</value>
+  </data>
+  <data name="pleaseenteremployeeid" xml:space="preserve">
+    <value>الرجاء إدخال الرقم الوظيفي للموظف</value>
+  </data>
+  <data name="pleaseentername" xml:space="preserve">
+    <value>الرجاء إدخال الإسم الثلاثي من فضلك</value>
+  </data>
+  <data name="pleaseenternewpassword" xml:space="preserve">
+    <value>يرجى إدخال كلمة المرور الجديدة</value>
+  </data>
+  <data name="pleaseenteroldpassword" xml:space="preserve">
+    <value>Please enter old password</value>
+  </data>
+  <data name="Pleaseenteryourpassword" xml:space="preserve">
+    <value>الرجاء إدخال كلمة المرور</value>
+  </data>
+  <data name="PleasenotethatthepasswordyouentereddoesntmatchwiththepasswordhintDoyoustillwanttocontinue" xml:space="preserve">
+    <value>Please note that the password you entered doesn't match with the password hint. Do you still want to continue?</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="quantity" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="quotegenerated" xml:space="preserve">
+    <value>تم تأكيد السعر</value>
+  </data>
+  <data name="readyforquote" xml:space="preserve">
+    <value>تأكيد السعر</value>
+  </data>
+  <data name="recentorders" xml:space="preserve">
+    <value>Recent Orders</value>
+  </data>
+  <data name="recentordersdashboard" xml:space="preserve">
+    <value>عملياتي الأخيرة</value>
+  </data>
+  <data name="referenceid" xml:space="preserve">
+    <value>رقم المرجع</value>
+  </data>
+  <data name="requestcreateddate" xml:space="preserve">
+    <value>التاريخ المطلوب</value>
+  </data>
+  <data name="requestdquandity" xml:space="preserve">
+    <value>الكمية المطلوبة</value>
+  </data>
+  <data name="requesteddate" xml:space="preserve">
+    <value>التاريخ المطلوب</value>
+  </data>
+  <data name="result" xml:space="preserve">
+    <value>النتيجة</value>
+  </data>
+  <data name="rim" xml:space="preserve">
+    <value>حجم الإطار</value>
+  </data>
+  <data name="salesorder" xml:space="preserve">
+    <value>إنشاء طلب مبيعات</value>
+  </data>
+  <data name="salesordercreateddate" xml:space="preserve">
+    <value>تاريخ إنشاء طلب المبيعات</value>
+  </data>
+  <data name="salesordergenerated" xml:space="preserve">
+    <value>تم إنشاء طلب المبيعات</value>
+  </data>
+  <data name="salesordersuccessfullycreated" xml:space="preserve">
+    <value>Sales Order successfully created.</value>
+  </data>
+  <data name="search" xml:space="preserve">
+    <value>البحث</value>
+  </data>
+  <data name="signout" xml:space="preserve">
+    <value>تسجيل الخروج</value>
+  </data>
+  <data name="somethingwentwrong" xml:space="preserve">
+    <value>Something went wrong</value>
+  </data>
+  <data name="somethingwentwrongwhilegeneratingUUIDPleasecheckwithIT" xml:space="preserve">
+    <value>Something went wrong while generating UUID.Please check with IT.</value>
+  </data>
+  <data name="somethingwentwrongwhileroutingtoknetpleasecheckwithIT" xml:space="preserve">
+    <value>لقد حدث خطأ ما أثناء التوجيه إلى الكي-نت. يرجى مراجعة قسم المعلوماتية</value>
+  </data>
+  <data name="status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="submit" xml:space="preserve">
+    <value>إرسال</value>
+  </data>
+  <data name="thefollwoingdetailsaresenttoyourregisteredemailaddress" xml:space="preserve">
+    <value>The follwoing details are sent to your registered email address.</value>
+  </data>
+  <data name="theprovidetokenisinvalidpleasecheckwithsystemadmin" xml:space="preserve">
+    <value>الرمز الذي أدخلته غير صالح-يرجى مراجعة مسؤول النظام</value>
+  </data>
+  <data name="tire" xml:space="preserve">
+    <value>إطار</value>
+  </data>
+  <data name="totalitems" xml:space="preserve">
+    <value>إجمالي المنتجات</value>
+  </data>
+  <data name="totalorders" xml:space="preserve">
+    <value>إجمالي الطلبات</value>
+  </data>
+  <data name="totalquotes" xml:space="preserve">
+    <value>إجمالي الأسعار</value>
+  </data>
+  <data name="transactionhistory" xml:space="preserve">
+    <value>العمليات السابقة</value>
+  </data>
+  <data name="transactionid" xml:space="preserve">
+    <value>رمز المعاملة</value>
+  </data>
+  <data name="update" xml:space="preserve">
+    <value>تحديث السلة</value>
+  </data>
+  <data name="used" xml:space="preserve">
+    <value>مستعمل</value>
+  </data>
+  <data name="useormorecharacterswithamixoflettersnumberssymbols" xml:space="preserve">
+    <value>استخدم 8 أحرف أو أكثر مزيج من الأحرف والأرقام والرموز.</value>
+  </data>
+  <data name="username" xml:space="preserve">
+    <value>معرف الموظف</value>
+  </data>
+  <data name="utilizationpercentage" xml:space="preserve">
+    <value>Utilization Percentage</value>
+  </data>
+  <data name="viewcart" xml:space="preserve">
+    <value>عرض سلة المشتريات</value>
+  </data>
+  <data name="viewdeatils" xml:space="preserve">
+    <value>عرض التفاصيل</value>
+  </data>
+  <data name="viewmyrequests" xml:space="preserve">
+    <value>عرض طلباتي</value>
+  </data>
+  <data name="welcometoALSAYERdealersportal" xml:space="preserve">
+    <value>مرحباً بك في بوابة موظفي الساير</value>
+  </data>
+  <data name="width" xml:space="preserve">
+    <value>العرض</value>
+  </data>
+  <data name="youarenotregisteredinthesystem" xml:space="preserve">
+    <value>أنت غير مسجل في النظام</value>
+  </data>
+  <data name="youremployeeidandcivilidisnotmatching" xml:space="preserve">
+    <value>رقم الموظف والبطاقة المدنية التي أدخلتها لا تتطابق مع سجلاتنا</value>
+  </data>
+</root>

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31624.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "emppay", "emppay.vbproj", "{7902A8FA-DD37-4DC4-83B3-1CF52597D1A4}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Asg.Common", "..\Asg.Common\Asg.Common.vbproj", "{25B44253-8C63-43B6-9A1C-F4D255CE1774}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7902A8FA-DD37-4DC4-83B3-1CF52597D1A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7902A8FA-DD37-4DC4-83B3-1CF52597D1A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7902A8FA-DD37-4DC4-83B3-1CF52597D1A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7902A8FA-DD37-4DC4-83B3-1CF52597D1A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{25B44253-8C63-43B6-9A1C-F4D255CE1774}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{25B44253-8C63-43B6-9A1C-F4D255CE1774}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{25B44253-8C63-43B6-9A1C-F4D255CE1774}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{25B44253-8C63-43B6-9A1C-F4D255CE1774}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8788E18A-1A89-4A16-8C2D-CEC96695D071}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,46 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="site.master.vb" Inherits="emppay.site" %>
+
+<!DOCTYPE html>
+
+<html dir="<%= Resources.top.aspx.dir.ToString()%>" lang="<%= Resources.top.aspx.headerlang.ToString()%>">
+<head runat="server">
+    <title>ALSAYER Employee Deductible Portal</title>
+    <meta charset="utf-8" />
+    <meta name="description" content="ALSAYER Dealer Portal" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="/assets/media/logos/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" id="css1" runat="server" />
+    <link rel="stylesheet" type="text/css" id="css2" runat="server" />
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body id="kt_body" class="bg-body">
+    <form id="form1" runat="server">
+        <div class="d-flex flex-column flex-root" style="background: url(/assets/media/login-bg.jpg); background-size: cover; background-position-x: center; background-position-y: center; height: 110vh">
+            <div class="d-flex flex-column flex-column-fluid">
+                <div class="d-flex  flex-center ex-column flex-column-fluid p-10 pb-lg-20">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </div>
+                <%--<div class="d-flex flex-center flex-column-auto p-10">
+                    <div class="d-flex align-items-center fw-bold fs-6 text-white">
+                        <a href="tel:1803803" class="text-white text-hover-primary px-2"><%= Resources.top.aspx.mastercontactinfo.ToString()%></a>
+                        <a href='/<%= Resources.top.aspx.langdir.ToString()%>/login' class="text-white text-hover-primary px-2"><%= Resources.top.aspx.langdesc.ToString()%>
+                            <img class="w-15px h-15px rounded-1 ms-2" src="/assets/media/flags/kuwait.svg" alt="">
+                        </a>
+                    </div>
+                </div>--%>
+            </div>
+        </div>
+        <script src="/assets/plugins/global/plugins.bundle.js"></script>
+        <script src="/assets/js/scripts.bundle.js"></script>
+        <script src="/formjs/handlerequest.js?hk=1"></script>
+    </form>
+</body>
+</html>
